@@ -13,4 +13,4 @@ Static website (SL/EN): 148 scenarios, leader pathway, presentations and speeche
 Datoteka `.nojekyll` mora ostati (GitHub sicer ne servira nekaterih datotek).
 Keep the `.nojekyll` file.
 
-Built 2026-11-30 from Flaim_aplikacija@5844931. Scenario descriptions and images: FLAIM Systems Pty Ltd.
+Built 2026-11-30 from Flaim_aplikacija@55c318e. Scenario descriptions and images: FLAIM Systems Pty Ltd.
